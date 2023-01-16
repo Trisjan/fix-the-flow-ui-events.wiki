@@ -1,1 +1,1 @@
-asd
+Tijdens het analyseren heb ik de opdracht goed doorgenomen en gelezen. Het is de bedoeling dat je schetsen maakt voor elke animatie en deze daarna realiseert in code. We kregen een aantal hulpmiddelen in de [docs/INSTRUCTIONS.md](https://github.com/trisjan/fix-the-flow-ui-events/blob/main/docs/INSTRUCTIONS.md). Deze waar behulpzaam bij het maken van de opdracht. 
